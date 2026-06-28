@@ -1,0 +1,138 @@
+.overpass-typefont {
+  font-family: 'Overpass', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+body {
+    font-family: 'Overpass', sans-serif;
+    background-color: hsl(213, 20%, 9%);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+.card {
+    background: linear-gradient( hsl(218, 15%, 25%),hsl(213, 19%, 18%), hsl(218, 13%, 13%));
+    height: 400px;
+    width: 400px;
+    border-radius: 25px;
+}
+
+.type {
+    margin: 8% 8%;
+}
+
+.content {
+    text-align: left;
+}
+
+
+.content h1 {
+    color: hsl(0, 100%, 100%);
+}
+
+.card p {
+    font-size: 15px;
+    font-weight: 300;
+    width: 100%;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.6;
+}
+
+#rating {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin: 4% 0;
+    column-gap: 6%;
+
+}
+
+.rate-btn {
+    color: hsl(224, 10%, 70%);
+    background-color: hsl(214, 8%, 33%);
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.rate-btn:hover {
+    background-color: hsl(25, 97%, 53%);
+    color: black;
+}
+
+.rate-btn:focus {
+    background-color: white;
+    color: black;
+}
+
+#submit-btn {
+    font-family: 'Overpass', sans-serif;
+    letter-spacing: 1px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-color: hsl(25, 97%, 53%);
+    color: black;
+    border: none;
+    border-radius: 25px;
+    width: 100%;
+    padding: 12px;
+    margin-top: 4%;
+}
+
+#submit-btn:hover {
+    background-color: hsl(0, 100%, 100%);
+}
+
+.content img {
+    background-color: hsl(214, 8%, 33%);
+    border-radius: 50%;
+    padding: 4%;
+    height: auto;
+}
+
+#thank-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#rating-text {
+    display: inline-block;
+    background-color: hsl(214, 8%, 33%);
+    color: hsl(25, 97%, 53%);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    border-radius: 25px;
+    padding: 7px;
+    margin: 6%;
+}
+
+#thank-text {
+    color: white;
+}
+
+@media (min-width: 375px )and (max-width: 500px){
+    
+    .card {
+        width: 90%;
+        max-width: 400px;
+        padding: 24px;
+    }
+}
+
+@media (min-width: 768px) {
+    .card {
+        width: 400px;
+    }
+}
